@@ -5,7 +5,7 @@ describe("migration helpers", () => {
     const sql = pgStackUpSql();
 
     expect(sql).toContain("$pgstack_install$");
-    expect(sql).toContain("_pgstack_orm_row_trigger_func");
+    expect(sql).toContain("_pgstack_row_trigger_func");
     expect(sql).toContain("_pgstack_orm_create_triggers");
     expect(sql).toContain("_pgstack_orm_create_table_trigger");
     expect(sql).toContain("_bemi_row_trigger_func");
