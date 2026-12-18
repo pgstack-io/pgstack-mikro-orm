@@ -20,10 +20,10 @@ const wrapOriginalQuery = () => {
       context && context.constructor === Object &&
       sql && writeOperationsRegex.test(sql)
     ) {
-      const contextComment = `/*Bemi ${JSON.stringify(context)} Bemi*/`
+      const contextComment = `/*PgStack ${JSON.stringify(context)} PgStack*/`
       if (contextComment.length <= MAX_CONTEXT_SIZE) {
         obj.sql = `${sql} ${contextComment}`;
-        if (process.env.BEMI_DEBUG) console.log(`>>[Bemi] ${obj.sql}`);
+        if (process.env.PGSTACK_DEBUG) console.log(`>>[PgStack] ${obj.sql}`);
       }
     }
     return originalQuery.call(this, conn, obj);
@@ -46,9 +46,9 @@ export const setContext = (
 };
 
 
-export const bemiContext = (context: any) => {
+export const pgStackContext = (context: any) => {
   wrapOriginalQuery();
   ASYNC_LOCAL_STORAGE.enterWith(context);
 }
 
-export { bemiUpSql, bemiDownSql } from "./migration-helpers";
+export { pgStackUpSql, pgStackDownSql } from "./migration-helpers";

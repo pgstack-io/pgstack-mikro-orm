@@ -1,6 +1,6 @@
 {
-  "name": "@bemi-db/mikro-orm",
-  "version": "0.4.0",
+  "name": "@pgstack-io/mikro-orm",
+  "version": "0.5.0",
   "description": "Automatic data change tracking for MikroORM",
   "main": "dist/index.js",
   "module": "./dist/index.mjs",
@@ -9,18 +9,18 @@
     "dist"
   ],
   "bin": {
-    "bemi": "dist/cli.js"
+    "pgstack-mikro-orm": "dist/cli.js"
   },
   "repository": {
     "type": "git",
-    "url": "git://github.com/BemiHQ/bemi-mikro-orm.git"
+    "url": "https://github.com/pgstack-io/pgstack-mikro-orm.git"
   },
   "author": "",
   "license": "LGPL-3.0",
   "bugs": {
-    "url": "https://github.com/BemiHQ/bemi-mikro-orm/issues"
+    "url": "https://github.com/pgstack-io/pgstack-mikro-orm/issues"
   },
-  "homepage": "https://github.com/BemiHQ/bemi-mikro-orm#readme",
+  "homepage": "https://github.com/pgstack-io/pgstack-mikro-orm#readme",
   "dependencies": {
     "commander": "^11.1.0",
     "knex": "^3.1.0"
@@ -36,7 +36,7 @@
   },
   "scripts": {
     "build": "tsup",
-    "test": "jest --watch"
+    "test": "jest"
   },
   "registry-url": "https://registry.npmjs.org/",
   "tsup": {
@@ -69,5 +69,8 @@
     ],
     "coverageDirectory": "../coverage",
     "testEnvironment": "node"
+  },
+  "overrides": {
+    "esbuild": "^0.28.1"
   }
 }
