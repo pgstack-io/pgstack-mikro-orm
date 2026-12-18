@@ -1,7 +1,7 @@
 {
   "name": "@bemi-db/mikro-orm",
-  "version": "0.4.0",
-  "description": "Automatic data change tracking for MikroORM",
+  "version": "0.4.1",
+  "description": "DEPRECATED: Renamed to @pgstack-io/mikro-orm. Automatic data change tracking for MikroORM",
   "main": "dist/index.js",
   "module": "./dist/index.mjs",
   "types": "./dist/index.d.ts",
@@ -13,14 +13,14 @@
   },
   "repository": {
     "type": "git",
-    "url": "git://github.com/BemiHQ/bemi-mikro-orm.git"
+    "url": "https://github.com/pgstack-io/pgstack-mikro-orm.git"
   },
-  "author": "",
+  "author": "Evgeny Li <evgeny@pgstack.io>",
   "license": "LGPL-3.0",
   "bugs": {
-    "url": "https://github.com/BemiHQ/bemi-mikro-orm/issues"
+    "url": "https://github.com/pgstack-io/pgstack-mikro-orm/issues"
   },
-  "homepage": "https://github.com/BemiHQ/bemi-mikro-orm#readme",
+  "homepage": "https://github.com/pgstack-io/pgstack-mikro-orm#readme",
   "dependencies": {
     "commander": "^11.1.0",
     "knex": "^3.1.0"
